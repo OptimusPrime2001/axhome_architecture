@@ -39,7 +39,7 @@ export default function AboutPage() {
       <AboutVisionMission />
       <AboutCoreValues />
       <AboutCapabilities />
-      <AboutTeam />
+      {/* <AboutTeam /> */}
       <AboutProcess />
       <AboutCtaBanner />
     </>

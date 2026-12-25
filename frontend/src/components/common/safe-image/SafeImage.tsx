@@ -32,7 +32,6 @@ export const SafeImage: React.FC<SafeImageProps> = ({
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
 
   const trimmed = src?.trim() ?? "";
-  console.log("🚀 ~ SafeImage ~ trimmed:", trimmed);
   const isBrokenOrInvalid = !isValidImageSrc(trimmed) || failedSrc === trimmed;
   const resolvedSrc = isBrokenOrInvalid ? fallbackSrc : trimmed;
   const shouldBypassOptimizer =
