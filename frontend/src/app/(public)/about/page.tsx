@@ -5,7 +5,6 @@ import {
   AboutHero,
   AboutProcess,
   AboutStoryTimeline,
-  AboutTeam,
   AboutVisionMission,
   PageBreadcrumbJsonLd,
 } from "@components";
