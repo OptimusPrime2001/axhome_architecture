@@ -312,7 +312,7 @@ export const ABOUT_PROCESS_STEPS: AboutProcessStep[] = [
   {
     id: "about-step-1",
     number: "01",
-    title: "Khảo sát & Tư vấn sâu",
+    title: "Khảo sát & Tư vấn ký hợp đồng",
     description:
       "Trực tiếp đo đạc địa hình bằng máy laser, thẩm định thổ nhưỡng, quan trắc hướng nắng, hướng gió và chi tiết thói quen sinh hoạt của từng thành viên trong gia đình.",
     durationLabel: "Thời gian: 3 - 5 ngày",
@@ -320,10 +320,10 @@ export const ABOUT_PROCESS_STEPS: AboutProcessStep[] = [
   {
     id: "about-step-2",
     number: "02",
-    title: "Phương án ý tưởng & 3D",
+    title: "Ý tưởng 2D & 3D",
     description:
       "Trình bày mặt bằng công năng tối ưu và 02 phương án kiến trúc 3D phối cảnh ánh sáng thực tế. Thảo luận và tinh chỉnh cho tới khi đạt sự đồng thuận tuyệt đối của gia chủ.",
-    durationLabel: "Thời gian: 15 - 20 ngày",
+    durationLabel: "Thời gian: 10 - 15 ngày",
   },
   {
     id: "about-step-3",
