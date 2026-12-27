@@ -122,6 +122,9 @@
   font-size: $text-xl;
   line-height: 26px;
   margin-bottom: 8px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
 }
 
 .cardExcerpt {
