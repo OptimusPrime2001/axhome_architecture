@@ -10,6 +10,7 @@ import {
   CompanyIntro,
   ContactCta,
   Container,
+  PartnersSection,
   SafeImage,
   ScrollReveal,
   SectionHeader,
@@ -279,6 +280,8 @@ export default function HomePage() {
 
       {/* 9. CTA + CONTACT FORM SECTION */}
       <ContactCta />
+
+      <PartnersSection />
     </>
   );
 }

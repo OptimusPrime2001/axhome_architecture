@@ -171,6 +171,9 @@
   font-weight: 600;
   line-height: 20px;
   color: $color-text-inverse;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
 }
 
 .lightboxBackdrop {
