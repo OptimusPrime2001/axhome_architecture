@@ -1,6 +1,6 @@
 import DuluxLogo from "@assets/partners/dulux.png";
 import JotunLogo from "@assets/partners/jotun.png";
-import ScgLogo from "@assets/partners/scg.png";
+import KatocoLogo from "@assets/partners/katoco.png";
 import XingFaLogo from "@assets/partners/xingfa.png";
 import { ScrollReveal } from "@components/animate-ui";
 import { Container } from "@components/ui";
@@ -25,16 +25,16 @@ const PARTNERS_AXHOME = [
     link: "https://www.jotun.com/vn-vi/decorative",
   },
   {
-    id: "pn-scg",
-    alt: "partner-scg",
-    img: ScgLogo,
+    id: "pn-katoco",
+    alt: "partner-katoco",
+    img: KatocoLogo,
     link: "https://www.scgvietnam.vn/",
   },
   {
     id: "pn-xingfa",
     alt: "partner-xingfa",
     img: XingFaLogo,
-    link: "https://www.xingfa.vn/",
+    link: "https://katoco.com.vn/",
   },
 ] as const;
 export const PartnersSection: React.FC<PartnersSectionProps> = () => {
